@@ -1,0 +1,13 @@
+{
+  "crons": [
+    {
+      "path": "/api/healthcheck?auto=true",
+      "schedule": "*/15 * * * *"
+    }
+  ],
+  "functions": {
+    "api/healthcheck.js": {
+      "maxDuration": 30
+    }
+  }
+}

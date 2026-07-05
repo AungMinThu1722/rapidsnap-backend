@@ -1,0 +1,9 @@
+{
+  "name": "rapidsnap-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "RapidSnap VPN backend — healthchecks V2Ray subscription servers and serves filtered list",
+  "dependencies": {
+    "node-fetch": "^3.3.0"
+  }
+}
